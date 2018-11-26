@@ -1,4 +1,6 @@
-- [ ] Testbench Module
+- [ ] Main Module
 - [ ] Statistics Module
 - [ ] Data Cache Module
 - [ ] Instruction Cache Module
+- [ ] MESI module
+- [ ] LRU module
