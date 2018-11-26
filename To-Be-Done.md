@@ -4,7 +4,11 @@
 - [X] Data Cache Module
 - [X] Instruction Cache Module
 - [X] MESI module
+
+* Needs a section for the instruction cache
+
 - [X] LRU module
+- [ ] Verify these are all working correctly and doing what they should be
 
 ## Now the meat 
 - [ ] Figure out what to do with different modes
