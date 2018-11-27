@@ -12,6 +12,7 @@
 
 ## Now the meat 
 - [X] n = 9 should print the contents of the entire cache that is valid (to console? to file?)
+- [ ] Add MESI functions for n = 3 and n = 4
 - [ ] Figure out what to do with different modes
 - [ ] Print communication with L2 cache including the hex address
 - [X] Add hits, misses, and whatnot to the statistics struct where necessary
