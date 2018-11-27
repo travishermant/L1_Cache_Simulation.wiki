@@ -11,10 +11,10 @@
 - [ ] Verify these are all working correctly and doing what they should be
 
 ## Now the meat 
-- [ ] n = 9 should print the contents of the entire cache that is valid (to console? to file?)
+- [X] n = 9 should print the contents of the entire cache that is valid (to console? to file?)
 - [ ] Figure out what to do with different modes
 - [ ] Print communication with L2 cache including the hex address
-- [ ] Add hits, misses, and whatnot to the statistics struct where necessary
+- [X] Add hits, misses, and whatnot to the statistics struct where necessary
 - [ ] Standardize the code so it looks more cohesive 
 
 * Change variables so that they make sense
